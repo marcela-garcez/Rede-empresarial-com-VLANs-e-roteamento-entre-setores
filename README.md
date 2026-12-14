@@ -1,6 +1,6 @@
 # Projeto 02 — VLANs e Roteamento Inter-VLAN
 
-#Laboratório desenvolvido no Cisco Packet Tracer com o objetivo de implementar uma rede empresarial segmentada por VLANs, permitindo a comunicação entre diferentes departamentos por meio do roteamento Router-on-a-stick.
+Laboratório desenvolvido no Cisco Packet Tracer com o objetivo de implementar uma rede empresarial segmentada por VLANs, permitindo a comunicação entre diferentes departamentos por meio do roteamento Router-on-a-stick.
 
 ## Tecnologias e conceitos utilizados
 
